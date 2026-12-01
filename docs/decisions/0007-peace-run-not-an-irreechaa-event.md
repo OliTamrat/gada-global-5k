@@ -63,7 +63,7 @@ section is framed around distance running rather than heritage.
   details. It previously lived in `src/lib/email.ts`, which meant six page
   components imported their name from an email module and a rename touched 39
   string literals across 18 files. `scripts/docs-truth.mjs` now fails if the
-  README or `.claude/CLAUDE.md` names an event that `event.ts` does not.
+  README or `AGENTS.md` names an event that `event.ts` does not.
 - **Physical goods may carry the old name or Irreechaa artwork.** Medals,
   shirts and printed material already ordered are not changed by this decision
   and need checking against their proofs before anything is reprinted.

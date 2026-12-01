@@ -17,11 +17,11 @@ const read = (p) => readFileSync(p, "utf8").replace(/\s+/g, " ");
 const reg = read("src/lib/registration.ts");
 const prices = [...reg.matchAll(/price:\s*(\d+)/g)].map((m) => Number(m[1]) / 100);
 if (prices.length < 3) fail("registration.ts price extractor matched <3 tiers — fix the regex, not the docs");
-// The root CLAUDE.md is a one-line pointer (@AGENTS.md); the real
-// briefing with the tier table is .claude/CLAUDE.md.
-const claude = read(".claude/CLAUDE.md");
+// The root AGENTS.md is a one-line pointer (@AGENTS.md); the real
+// briefing with the tier table is AGENTS.md.
+const claude = read("AGENTS.md");
 for (const p of prices) {
-  if (!claude.includes(`$${p}`)) fail(`CLAUDE.md does not mention the $${p} tier that registration.ts charges`);
+  if (!claude.includes(`$${p}`)) fail(`AGENTS.md does not mention the $${p} tier that registration.ts charges`);
 }
 
 // --- waves: order in src/lib/waves.ts -----------------------------------
@@ -57,7 +57,7 @@ if (!eventName || !eventLockup) {
   fail("event.ts name/lockup extractor matched nothing — fix the regex, not the docs");
 } else {
   const forms = [eventName[1], eventLockup[1]];
-  for (const doc of ["README.md", ".claude/CLAUDE.md", "docs/overview.md"]) {
+  for (const doc of ["README.md", "AGENTS.md", "docs/overview.md"]) {
     const text = read(doc);
     if (!forms.some((f) => text.includes(f))) {
       fail(`${doc} names neither "${forms[0]}" nor "${forms[1]}", the forms event.ts defines`);

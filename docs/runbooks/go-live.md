@@ -4,7 +4,7 @@
 secrets) DB reachability and the six tables, which Stripe mode the key is
 and whether the webhook secret is set, Resend wiring, and the site URL.
 503 until everything required is present. The authoritative, current
-checklist lives in the repo CLAUDE.md ("NEXT TODO"); the invariants:
+checklist lives in the repo AGENTS.md ("NEXT TODO"); the invariants:
 
 1. **Clear the test data first** (`runbooks/clear-test-data.md`) — bib 101
    is consumed by the sandbox test and both Stripe modes share one

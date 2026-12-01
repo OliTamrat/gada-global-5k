@@ -165,7 +165,7 @@ bibs from 101.
 
 **You own the source code** — the full repository, with `master` as the deployed branch.
 
-**The runbook lives with it.** `.claude/CLAUDE.md` documents the event facts, infrastructure,
+**The runbook lives with it.** `AGENTS.md` documents the event facts, infrastructure,
 race-day timing model, go-live steps, and every issue encountered during the build so the
 next person does not repeat them.
 

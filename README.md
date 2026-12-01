@@ -43,7 +43,7 @@ from timeout defaults and still need organizer confirmation — see
 (registration tiers, wave order, sponsor levels, ADR numbering) are graded
 against the code by `scripts/docs-truth.mjs` in CI.
 
-`.claude/CLAUDE.md` is the full operational briefing — event facts,
+`AGENTS.md` is the full operational briefing — event facts,
 infrastructure status, the exact webhook and timing gotchas that have
 already cost real runners a bib once. Read it before touching Stripe,
 the race clock, or anything under `/race`.
